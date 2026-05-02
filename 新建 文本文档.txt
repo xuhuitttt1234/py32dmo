@@ -1,0 +1,4 @@
+git remote -v
+
+# 把远程地址改成你真实的 GitHub 仓库地址
+git remote set-url origin  https://github.com/xuhuitttt1234/py32dmo.git
