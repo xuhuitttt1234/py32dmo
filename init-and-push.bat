@@ -3,8 +3,8 @@ chcp 65001
 setlocal enabledelayedexpansion
 
 :: ========== 请在这里修改你的信息 ==========
-set GIT_USER_NAME=xuhuitttt
-set GIT_USER_EMAIL=897774299@qq.com
+set GIT_USER_NAME=你的GitHub用户名
+set GIT_USER_EMAIL=你的GitHub注册邮箱
 set GIT_REMOTE_URL=https://github.com/你的GitHub用户名/PY32Dmo.git
 set COMMIT_MSG=首次提交：上传PY32系列Demo项目
 :: ==========================================
@@ -28,7 +28,7 @@ if not exist .git (
 :: 添加所有文件到暂存区（会自动遵守.gitignore规则）
 git add .
 
-:: 提交文件
+:: 提交文件（如果有修改）
 git commit -m "%COMMIT_MSG%"
 
 :: 关联远程仓库（如果还没关联）
@@ -40,8 +40,8 @@ if %errorlevel% neq 0 (
     echo 已关联远程仓库，跳过关联步骤
 )
 
-:: 推送到main分支
-git push -u origin main
+:: 推送到master分支（和本地保持一致）
+git push -u origin master
 
 echo ==========================================
 echo 操作完成！按任意键关闭窗口
