@@ -3,9 +3,9 @@ chcp 65001
 setlocal enabledelayedexpansion
 
 :: ========== 请在这里修改你的信息 ==========
-set GIT_USER_NAME=你的GitHub用户名
-set GIT_USER_EMAIL=你的GitHub注册邮箱
-set GIT_REMOTE_URL=https://github.com/你的GitHub用户名/PY32Dmo.git
+set GIT_USER_NAME=xuhuitttt
+set GIT_USER_EMAIL=897774299@qq.com
+set GIT_REMOTE_URL=https://github.com/xuhuitttt/PY32Dmo.git
 set COMMIT_MSG=首次提交：上传PY32系列Demo项目
 :: ==========================================
 
