@@ -1,0 +1,33 @@
+# 编译生成的临时文件/文件夹
+Objects/
+Listings/
+build/
+output/
+*.bak
+*.log
+*.bin
+*.hex
+*.elf
+*.map
+*.axf
+
+# 工程配置临时文件
+*.uvgui.*
+*.uvopt
+*.uvoptx
+*.uvprojx.bak
+*.IARBackup/
+*.ewt
+*.ewd
+*.ewp
+
+# 系统临时文件
+Thumbs.db
+.DS_Store
+*.tmp
+*.swp
+
+# 如果你不想上传带感叹号的未完成项目，可以加上这几行（可选）
+# 00PY32F030 项目/
+# 01系统心跳 + 多任务并行基础/
+# 02按键数据共享/
